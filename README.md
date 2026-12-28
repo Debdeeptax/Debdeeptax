@@ -1,25 +1,21 @@
-# Debdeepta Bhar
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
+  <img alt="Debdeepta Bhar. I build AI tools for developers. M.Tech CS, SRM 2028. Not code that works in the demo, but code you can test, explain and trust. Not AI answers you have to believe, but AI answers that come with evidence." src="assets/hero-light.svg" width="100%">
+</picture>
 
-I build AI tools for developers: software that helps people understand, test and trust their code.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/checks-dark.svg">
+  <img alt="All 3 checks passed. repo-pulse, 39 tests. defect-predictor, 230 tests. selenium-exam-prep, 65 tests." src="assets/checks-light.svg" width="100%">
+</picture>
 
-M.Tech Computer Science student at SRM Institute of Science and Technology, from Kolkata, India.
+### Open the projects
 
-### Selected work
+- **[repo-pulse](https://github.com/Debdeeptax/repo-pulse)**: Python, SQLite, SQL, GitHub API
+- **[defect-predictor](https://github.com/Debdeeptax/defect-predictor)**: Python, Flask, scikit-learn, SHAP
+- **[selenium-exam-prep](https://github.com/Debdeeptax/selenium-exam-prep)**: Python, Selenium, pytest
 
-**[defect-predictor](https://github.com/Debdeeptax/defect-predictor)**: finds the files most likely to contain bugs. Give it a file, a ZIP or a Git link, and it ranks the risky files and explains why. Python, Flask, scikit-learn, SHAP.
+I also work with C++, TensorFlow, FastAPI, Git and GitHub Actions.
 
-**[selenium-exam-prep](https://github.com/Debdeeptax/selenium-exam-prep)**: a beginner's practice kit for browser testing, with 65 working tests and its own practice website. Python, Selenium, pytest.
-
-**[customer-segmentation](https://github.com/Debdeeptax/customer-segmentation)**: groups shopping mall customers by behaviour, with a small web app to explore the results. Python, K-Means, Flask.
-
-### Working on now
-
-A series of developer tools built with LLMs, starting with repository health and AI cost analysis. Next: turning messy bug reports into clear issues, and explaining why code was written the way it was.
-
-### Tools I use
-
-Python, SQL, C++, scikit-learn, TensorFlow, Flask, FastAPI, SQLite, pytest, Selenium, Git, GitHub Actions
-
-### Contact
+### Say hello
 
 [LinkedIn](https://www.linkedin.com/in/debdeeptabh03/) · [Kaggle](https://www.kaggle.com/debdeepta)

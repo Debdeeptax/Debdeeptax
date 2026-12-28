@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 306" role="img" aria-label="Project checks: repo-pulse, 39 tests; defect-predictor, 230 tests; selenium-exam-prep, 65 tests"><rect x=".5" y=".5" width="1199" height="305" rx="14" fill="#131019" stroke="#342e42"/>
+<text x="48" y="58" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="28" font-weight="700" fill="#f1eef7" text-anchor="start" xml:space="preserve">All 3 checks passed</text>
+<path d="M1 96H1199" stroke="#342e42"/>
+<circle cx="62" cy="131" r="14" fill="#4cc46a"/><path d="M55.5 131.5l4.5 4.5 8.5-9" fill="none" stroke="#131019" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="94" y="138" font-family="ui-monospace,'Cascadia Mono',Consolas,Menlo,monospace" font-size="20" font-weight="700" fill="#f1eef7" text-anchor="start" xml:space="preserve">repo-pulse</text>
+<text x="340" y="138" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="19" font-weight="400" fill="#a59db6" text-anchor="start" xml:space="preserve">Is this GitHub project alive, and what would an AI charge to read it?</text>
+<text x="1152" y="138" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="19" font-weight="600" fill="#f1eef7" text-anchor="end" xml:space="preserve">39 tests</text>
+<path d="M1 166H1199" stroke="#342e42"/>
+<circle cx="62" cy="201" r="14" fill="#4cc46a"/><path d="M55.5 201.5l4.5 4.5 8.5-9" fill="none" stroke="#131019" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="94" y="208" font-family="ui-monospace,'Cascadia Mono',Consolas,Menlo,monospace" font-size="20" font-weight="700" fill="#f1eef7" text-anchor="start" xml:space="preserve">defect-predictor</text>
+<text x="340" y="208" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="19" font-weight="400" fill="#a59db6" text-anchor="start" xml:space="preserve">Ranks the files most likely to contain bugs, and explains why</text>
+<text x="1152" y="208" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="19" font-weight="600" fill="#f1eef7" text-anchor="end" xml:space="preserve">230 tests</text>
+<path d="M1 236H1199" stroke="#342e42"/>
+<circle cx="62" cy="271" r="14" fill="#4cc46a"/><path d="M55.5 271.5l4.5 4.5 8.5-9" fill="none" stroke="#131019" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="94" y="278" font-family="ui-monospace,'Cascadia Mono',Consolas,Menlo,monospace" font-size="20" font-weight="700" fill="#f1eef7" text-anchor="start" xml:space="preserve">selenium-exam-prep</text>
+<text x="340" y="278" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="19" font-weight="400" fill="#a59db6" text-anchor="start" xml:space="preserve">Browser testing practice kit with its own practice site</text>
+<text x="1152" y="278" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="19" font-weight="600" fill="#f1eef7" text-anchor="end" xml:space="preserve">65 tests</text>
+</svg>
