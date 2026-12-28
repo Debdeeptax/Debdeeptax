@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 468" role="img" aria-label="Git graph of my last 30 commits across defect-predictor, repo-pulse, house-price-prediction, selenium-exam-prep, online-fraud-detection, other projects"><rect x=".5" y=".5" width="1199" height="467" rx="14" fill="#131019" stroke="#342e42"/>
+<text x="48.0" y="62.0" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="28" font-weight="700" fill="#f1eef7" text-anchor="start">My last 30 commits</text>
+<text x="1152.0" y="60.0" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="18" font-weight="400" fill="#a59db6" text-anchor="end">oldest to newest, one lane per project</text>
+<text x="48.0" y="134.0" font-family="ui-monospace,'Cascadia Mono',Consolas,Menlo,monospace" font-size="18" font-weight="600" fill="#f1eef7" text-anchor="start">defect-predictor</text>
+<path d="M330 128H1136" stroke="#342e42" stroke-width="2"/>
+<text x="48.0" y="186.0" font-family="ui-monospace,'Cascadia Mono',Consolas,Menlo,monospace" font-size="18" font-weight="600" fill="#f1eef7" text-anchor="start">repo-pulse</text>
+<path d="M330 180H1136" stroke="#342e42" stroke-width="2"/>
+<text x="48.0" y="238.0" font-family="ui-monospace,'Cascadia Mono',Consolas,Menlo,monospace" font-size="18" font-weight="600" fill="#f1eef7" text-anchor="start">house-price-prediction</text>
+<path d="M330 232H1136" stroke="#342e42" stroke-width="2"/>
+<text x="48.0" y="290.0" font-family="ui-monospace,'Cascadia Mono',Consolas,Menlo,monospace" font-size="18" font-weight="600" fill="#f1eef7" text-anchor="start">selenium-exam-prep</text>
+<path d="M330 284H1136" stroke="#342e42" stroke-width="2"/>
+<text x="48.0" y="342.0" font-family="ui-monospace,'Cascadia Mono',Consolas,Menlo,monospace" font-size="18" font-weight="600" fill="#f1eef7" text-anchor="start">online-fraud-detection</text>
+<path d="M330 336H1136" stroke="#342e42" stroke-width="2"/>
+<text x="48.0" y="394.0" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="18" font-weight="600" fill="#f1eef7" text-anchor="start">other projects</text>
+<path d="M330 388H1136" stroke="#342e42" stroke-width="2"/>
+<path d="M330.0 232C343.9 232 343.9 232 357.8 232C371.7 232 371.7 128 385.6 128C399.5 128 399.5 128 413.4 128C427.3 128 427.3 128 441.2 128C455.1 128 455.1 128 469.0 128C482.9 128 482.9 128 496.8 128C510.7 128 510.7 128 524.6 128C538.4 128 538.4 128 552.3 128C566.2 128 566.2 128 580.1 128C594.0 128 594.0 128 607.9 128C621.8 128 621.8 128 635.7 128C649.6 128 649.6 128 663.5 128C677.4 128 677.4 128 691.3 128C705.2 128 705.2 284 719.1 284C733.0 284 733.0 284 746.9 284C760.8 284 760.8 128 774.7 128C788.6 128 788.6 128 802.5 128C816.4 128 816.4 180 830.3 180C844.2 180 844.2 180 858.1 180C872.0 180 872.0 180 885.9 180C899.8 180 899.8 180 913.7 180C927.6 180 927.6 180 941.4 180C955.3 180 955.3 232 969.2 232C983.1 232 983.1 336 997.0 336C1010.9 336 1010.9 388 1024.8 388C1038.7 388 1038.7 388 1052.6 388C1066.5 388 1066.5 388 1080.4 388C1094.3 388 1094.3 388 1108.2 388C1122.1 388 1122.1 388 1136.0 388" fill="none" stroke="#a98bff" stroke-width="3"/>
+<circle cx="330.0" cy="232" r="7" fill="#a98bff" stroke="#131019" stroke-width="3"/>
+<text x="330.0" y="438.0" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="17" font-weight="400" fill="#a59db6" text-anchor="middle">Jun 2025</text>
+<circle cx="357.8" cy="232" r="7" fill="#a98bff" stroke="#131019" stroke-width="3"/>
+<circle cx="385.6" cy="128" r="7" fill="#a98bff" stroke="#131019" stroke-width="3"/>
+<circle cx="413.4" cy="128" r="7" fill="#a98bff" stroke="#131019" stroke-width="3"/>
+<circle cx="441.2" cy="128" r="7" fill="#a98bff" stroke="#131019" stroke-width="3"/>
+<circle cx="469.0" cy="128" r="7" fill="#a98bff" stroke="#131019" stroke-width="3"/>
+<circle cx="496.8" cy="128" r="7" fill="#a98bff" stroke="#131019" stroke-width="3"/>
+<circle cx="524.6" cy="128" r="7" fill="#a98bff" stroke="#131019" stroke-width="3"/>
+<circle cx="552.3" cy="128" r="7" fill="#a98bff" stroke="#131019" stroke-width="3"/>
+<circle cx="580.1" cy="128" r="7" fill="#a98bff" stroke="#131019" stroke-width="3"/>
+<circle cx="607.9" cy="128" r="7" fill="#a98bff" stroke="#131019" stroke-width="3"/>
+<circle cx="635.7" cy="128" r="7" fill="#a98bff" stroke="#131019" stroke-width="3"/>
+<circle cx="663.5" cy="128" r="7" fill="#a98bff" stroke="#131019" stroke-width="3"/>
+<circle cx="691.3" cy="128" r="7" fill="#a98bff" stroke="#131019" stroke-width="3"/>
+<circle cx="719.1" cy="284" r="7" fill="#a98bff" stroke="#131019" stroke-width="3"/>
+<text x="719.1" y="438.0" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="17" font-weight="400" fill="#a59db6" text-anchor="middle">5 Nov</text>
+<circle cx="746.9" cy="284" r="7" fill="#a98bff" stroke="#131019" stroke-width="3"/>
+<circle cx="774.7" cy="128" r="7" fill="#a98bff" stroke="#131019" stroke-width="3"/>
+<circle cx="802.5" cy="128" r="7" fill="#a98bff" stroke="#131019" stroke-width="3"/>
+<circle cx="830.3" cy="180" r="7" fill="#a98bff" stroke="#131019" stroke-width="3"/>
+<text x="830.3" y="438.0" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="17" font-weight="400" fill="#a59db6" text-anchor="middle">28 Dec</text>
+<circle cx="858.1" cy="180" r="7" fill="#a98bff" stroke="#131019" stroke-width="3"/>
+<circle cx="885.9" cy="180" r="7" fill="#a98bff" stroke="#131019" stroke-width="3"/>
+<circle cx="913.7" cy="180" r="7" fill="#a98bff" stroke="#131019" stroke-width="3"/>
+<circle cx="941.4" cy="180" r="7" fill="#a98bff" stroke="#131019" stroke-width="3"/>
+<circle cx="969.2" cy="232" r="7" fill="#a98bff" stroke="#131019" stroke-width="3"/>
+<circle cx="997.0" cy="336" r="7" fill="#a98bff" stroke="#131019" stroke-width="3"/>
+<circle cx="1024.8" cy="388" r="7" fill="#a98bff" stroke="#131019" stroke-width="3"/>
+<circle cx="1052.6" cy="388" r="7" fill="#a98bff" stroke="#131019" stroke-width="3"/>
+<circle cx="1080.4" cy="388" r="7" fill="#a98bff" stroke="#131019" stroke-width="3"/>
+<circle cx="1108.2" cy="388" r="7" fill="#a98bff" stroke="#131019" stroke-width="3"/>
+<circle cx="1136.0" cy="388" r="9" fill="#4cc46a" stroke="#131019" stroke-width="3"/>
+</svg>
